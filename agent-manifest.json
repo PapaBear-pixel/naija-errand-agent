@@ -1,0 +1,10 @@
+{
+  "brand": "Naija Errand Desk Assistant",
+  "networks": [{"name": "naija_errand_desk", "front_man": "errand_assistant", "hocon": "./naija_errand_desk.network.json", "description": "Prototype Lagos errand desk: list services, quote by distance and urgency, check demo slots, fill the request form, and create, look up or cancel a browser-local demo request. No real dispatch or payment.", "tags": ["agentified-website", "lagos", "errands"], "sample_queries": ["What errand services do you offer and what are the base prices?", "Quote a document delivery for 8 km, urgent.", "Which demo slots are open tomorrow?", "Fill the form for a pharmacy pickup, 5 km, standard, tomorrow at 10:00, name Peter, pickup Ikeja, drop-off Surulere.", "Create that demo request.", "Can you pay a rider or dispatch a real errand?"]}],
+  "allowed_peers": [],
+  "peer_policy": {"mode": "closed", "deny_origins": [], "note": "No partner calls."},
+  "agent_mcp": {"protocol": "nsdeploy-agent-mcp/v1", "network": "naija_errand_desk", "front_man": "errand_assistant", "available": false, "reason": "Static GitHub Pages bundle; browser runtime and tools run on the page."},
+  "theme": {"primary": "#087f5b"},
+  "deployment": {"mode": "static", "browser_runtime": true, "demo_only": true},
+  "actions": {"version": 1, "module": "./site-actions.js", "agentTools": ["list_services", "quote_errand", "check_slots", "fill_request_form", "create_demo_request", "look_up_request", "cancel_demo_request"]}
+}
