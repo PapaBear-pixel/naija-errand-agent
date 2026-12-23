@@ -10,21 +10,17 @@ Truthful prototype for Cognizant's Open Agentic Web Challenge. A Lagos errand we
 - `site-actions.js` - shared tools used by the human form and browser assistant: `list_services`, `quote_errand`, `check_slots`, `fill_request_form`, `create_demo_request`, `look_up_request`, `cancel_demo_request`
 - `index.html` - live page and browser assistant interface
 
-## Demo video script for Peter (own voice, under 2 minutes)
-Record screen + your real voice. Do not use AI voice.
+## How to run locally
 
-0:00-0:15 "Hello, I am Peter. This is Naija Errand Desk, my live agentic website for Lagos errands. It is a truthful prototype: no real rider and no payment."
-Show homepage and pricing.
+This is a static site with no build step:
 
-0:15-0:40 "A person can use the form, and an agent can use the same tools. The site publishes an agent manifest and a network specification."
-Click manifest/network links briefly, return.
+```bash
+python3 -m http.server 8000
+# open http://localhost:8000
+```
 
-0:40-1:05 Click prompt: "Quote a document delivery for 8 km, urgent." Say: "The assistant calls the quote tool and shows the formula and total."
+Or open `index.html` directly in a browser.
 
-1:05-1:30 Click prompt: "Fill the form for pharmacy pickup, 5 km, standard, tomorrow 10:00, name Peter, pickup Ikeja, drop-off Surulere." Say: "Now it fills the visible form without submitting."
+## Prototype limits
 
-1:30-1:50 Type: "Create that demo request." Click Confirm. Say: "It asks for confirmation, then creates only a browser-local demo request with a code."
-
-1:50-2:00 "That is the open agentic web: one website, useful to people and agents, with clear limits. Thank you."
-
-Upload public to YouTube, title: Naija Errand Desk - Open Agentic Web Challenge Demo
+Demo only: pricing and slots are illustrative, requests are stored browser-locally, and there is no real rider dispatch, payment, wallet, or KYC.
